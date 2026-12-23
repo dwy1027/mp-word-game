@@ -1,4 +1,20 @@
-build/
+# Build outputs
+demo
 *.o
+*.obj
 *.exe
-__pycache__/
+*.out
+*.a
+*.so
+build/
+cmake-build-*/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
